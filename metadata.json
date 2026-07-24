@@ -1,0 +1,6 @@
+{
+  "name": "TalentPulse - Online Job Portal",
+  "description": "An interactive, user-friendly online job portal featuring smart search, multi-filter discovery, detailed job insights, AI skill matching, job application tracker, company directory, and employer job posting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
